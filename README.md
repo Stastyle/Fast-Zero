@@ -2,7 +2,9 @@
 
 אפליקציית ווב (PWA) בעברית לעזרה באיפוס נשק על גבי איפוסון 25 מ׳: מצלמים את המטרה, מקישים על הפגיעות, ומקבלים כמה קליקים לסובב ולאיזה כיוון.
 
-A Hebrew RTL PWA that assists rifle zeroing on the standard 25m zeroing target: photograph the target, tap the bullet hits, get click-adjustment instructions.
+**[לפתיחת האפליקציה](https://stastyle.github.io/Fast-Zero/)** · אפשר להוסיף אותה למסך הבית מתוך הדפדפן ולהשתמש בה גם בלי קליטה.
+
+A Hebrew RTL PWA that assists rifle zeroing on the standard 25m zeroing target: photograph the target, tap the bullet hits, get click-adjustment instructions. [Open the app](https://stastyle.github.io/Fast-Zero/).
 
 ## תכונות
 
@@ -37,9 +39,11 @@ Push ל-`main` מפעיל את `.github/workflows/deploy.yml` (בדיקות → 
 
 שימו לב: `base: '/Fast-Zero/'` ב-`vite.config.ts` חייב להתאים לשם הרפוזיטורי, אחרת ה-service worker נרשם בסקופ שגוי.
 
-## בדיקות ידניות במכשיר אמיתי
+## בדיקות ידניות לפני שחרור
 
-- [ ] צילום מטרה מהמצלמה (Android Chrome / iOS Safari)
-- [ ] צביטת זום והקשה מדויקת במסך הפגיעות במצב standalone ב-iOS
-- [ ] קריאות בשמש חזקה
-- [ ] טעינת האפליקציה במצב טיסה אחרי התקנה
+מה שבודקים ידנית על מכשיר אמיתי לפני כל שחרור:
+
+- צילום מטרה מהמצלמה (Android Chrome / iOS Safari)
+- צביטת זום והקשה מדויקת במסך הפגיעות במצב standalone ב-iOS
+- קריאות בשמש חזקה
+- טעינת האפליקציה במצב טיסה אחרי התקנה
